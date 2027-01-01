@@ -96,4 +96,7 @@ else:
     print("The floor division of 7 by 3 is not equal to the int converted value of 2.7.")
 
 #ended at 18. 
+#testing code now 
+a = 7
+print(a)
 
